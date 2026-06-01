@@ -4,5 +4,10 @@ export default [
   {
     ignores: ['**/lib'],
   },
+  {
+    rules: {
+      "eqeqeq": 'smart',
+    }
+  },
   ...markedEslintConfig,
 ];
