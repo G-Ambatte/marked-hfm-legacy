@@ -6,6 +6,7 @@ function config(options) {
     sourcemap: true,
     bundle: true,
     minify: true,
+    platform: 'node',
     ...options,
   };
 }
