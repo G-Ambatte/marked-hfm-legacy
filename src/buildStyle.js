@@ -14,7 +14,6 @@ async function build(options = {}) {
     .then((output) => {
       return output.css;
     }, (err) => {
-      console.error(err);
       throw err;
     });
 }
